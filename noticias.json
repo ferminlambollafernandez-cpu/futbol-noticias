@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-09T07:55:58.530405+00:00",
+  "actualizado": "2026-12-09T22:53:30.212276+00:00",
   "noticias": [
+    {
+      "titulo": "La rompió en Estudiantes, quedó libre en Brasil y podría volver al fútbol argentino - Infocielo",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYlBlc3MtYkhrWnMyNU03Y0M2dmNIRktKbHMtWjNmaEpoQjlobFNDV3VESXNfelJfeGQzTktSUHpHWFMwV3hDZ2ZmQ2lBZzJRbXRWV21objNDem9RdDR2Z25WaTd6NHhzT2E5YTBoanZqZ3NKRzB6X3lMN19OdHg0X3lISDFyWXFjYmJXOHRJVVFOMjdfcG5HRnRsbWdneF9zd1VuTkhVV2pwWWRHSVRILVlqLWRBbng4?oc=5",
+      "categoria": "Fútbol argentino",
+      "fecha": "Wed, 09 Dec 2026 21:18:25 GMT"
+    },
+    {
+      "titulo": "El VAR semiautomático llega a Argentina: cómo funciona la tecnología que se estrenará en la final del Torneo Clausura - Olé",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaldKWHZaWEo2MUUzX1VBN1VTY00yb2licVVIdGh1YXgxWmhkLTlPYkY1T09SaVZoQkpzSGdCb09xNnZJbmFxa0RpdlpwaTBUMUZ4djdKVE45MDQtR3hyZEZWaGNLWG0tek83RXA0Q2JHMVlXYXpqc0x5WGcxQm5pNjBscXJvdmZSaTJCZ25PeXY5Y0d5YWdGUWVlWFBINExOSDJSM2FFaHFXX0RQcUtHYkdWQUt4akNnUkFwRnB2aVN3RmtUWXJra09yTGVVWGFxbnd3UGwtUDJvZ3g3S3NTOXBFSW51dVRHVFY4bHZMaUVJMk5L0gH6AUFVX3lxTE5EU3NLcWF1UWhFXzl2TGlEbVZ2NS1BQ2I4cjZ5TWdxYmpoZVo1VXpVRHFpdFFsQ1E5TVRLSG82M09lRGRZNENyRlZuZmFVRjVIMFM5OWg5VkZKUnlfYkFhU2laSjhYT2x1UkZ5RlBBNXh3a3A2ZEYwOENDaUlGZXU3c2l4VldlN19sS2laMDItaUNTV1ptS2gxSlBBM3dOYjZ5cVEwUU5yUGFNVzNsNE9tY1dQVllGeFJjNFpKWTJzU240WmJESGlNZGdlODM2Zms5UDZtTm1ubm02VVNLY1NsMXBjS2NuRGpLYlotZzNPM25TZlpIcDdYNmc?oc=5",
+      "categoria": "Fútbol argentino",
+      "fecha": "Wed, 09 Dec 2026 20:46:20 GMT"
+    },
+    {
+      "titulo": "Es cordobés, tuvo una gran Primera Nacional y está a punto de jugar en Liga Profesional - Cadena 3 Argentina",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOEtiWEE2dGpqMEV2VlNXZGpvMGF0bHZMeXYzV0RDUWZJNGZmMDBFMndOU2hvZTFzWWk0YlE1RXpoaWtsbGZSeTF1UXlmZmFtWnhtQkw2N25peDlYSUE3MzNCVXl6bkdsRENsZ2VEdi1aNjRJWmQtVl9uUm1VRUdIN0x1MU91MVEwZ0UwOHhqRjVESnJFenRPQ1JQV2k5Nzl4UXh2NnlNSGZzMENyY2JvMTlQYjdKemlzbE5WZS1QNndLVzk4cHk2VGIzdGrSAdIBQVVfeXFMT3hoZUJCaXVNVGJqbzU4TkM4X2Y4RUR1SEdwa1NNMkRJUDVTdE1HYzhnVndXNmpkMGVZd2w4M2lvWkk4WUs2MWRzNHozVU5oeEZxdzc2dFN0U1dBT0pCaG5IYTFURjRsQU9Sc0hQTzV1VUhhTExoOE9YLXloZlAtbzExUHl1OHk4LTdSRTZYaElxcVFRVXhQcHRqTDVyV2l4d3J5NUFDeUdvNzFyT2NMWlpOSktfS2ppRkNfWUVNNjdOZmlkOHdVX2lTN3pJNXlWbDJR?oc=5",
+      "categoria": "Fútbol argentino",
+      "fecha": "Wed, 09 Dec 2026 21:52:26 GMT"
+    },
+    {
+      "titulo": "Violento cruce entre Paoloski y Arévalo por el arbitraje del fútbol argentino - La Nación",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeVdGQTJ4RkVRQ2pILVpfVjVmZlZXT3ZJY29rWlFfN2FWOU5ldmpTQ2lkQkpWQkR4OExSenZYSWRnQXRhcFIxWDJsNnRQYmlhNmI3ZU5ma281NzhTRk1nWHltR3dHd1h4U0dtZG9GRGhVbkQ4bHdiMUhRNmQxdmJ0M3dBaUFIcE9lTFp4VTd3TENJZmRTd2l5ZndpVi1ldU9SVFRocTFMVGlJWllJSXg0ZUk5bG9pMm1ZT0NLMGNiT1NsWkNDa0UtRUNtbnNrS2c?oc=5",
+      "categoria": "Fútbol argentino",
+      "fecha": "Wed, 09 Dec 2026 19:45:00 GMT"
+    },
     {
       "titulo": "La historia de la “señal divina” que pulverizó la racha sin goles más funesta del fútbol argentino: “¡El susto que se pegaron!\" - Infobae",
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQjFFUEVwZ2tXY2FzeW9pQmZjQ2U5UVg0eElPSzhucjNhckIyVU05WXA0UnlSZ29BU09YSjZSczNiYkRNc1VzVlJod0FGNjBJR21pTEkxeDBZMG14V1k3a1JPTm1RYlJGcjMxVzcwTzBjR2t2SUJ0RWJUMmM5eVdaekIwb2tweHdERnNsN1FUaGZaUjlJcE5mX0ZFaFVNM2lCSnRUQjYyeE9SckJxWW55bHBHc2VDRW9ldGJKRXZRQ0Fscjdhc3lRT3VqcmZlV2VuOWdleGdYMlVIQ1p0NUYtM21XYUJGQnRFckZhdjZQcGZaSU5sbWwtR9IBkwJBVV95cUxNNklBdU14UDBTRWhwamVyN3c3MTJ4ZlZ5Q01MYzZyMm94bTRZZmloZGF5Y2RXcUxDbGJUOGZBWmhwVWREek0zZzRDT2poX2xvOVBXT3N4T2RUcmJJZlliVC1hS21xRWxRNk9DNTRMMTZiT0ZDLTdIbUl0WkRnVTk0cVJHaDlZbmI2bDF0b2t0Y3Rib3h2SzZiUlBBc3gtd0puMURUQ3pLOWFPYjllaWVOVFVFbXB0bnJPS0JuVXdDVXc2Y2ZkWWh6QW93WHJKdUpjQTc5WHlOYTRXRnk3WUdMZ1lTY0xMQjVINTRSM0EwS29fWlc2ci1mSjFhSzd6V3FTajZNS2VfdGZMZk9faWw2d29qQQ?oc=5",
@@ -8,46 +32,22 @@
       "fecha": "Wed, 09 Dec 2026 05:52:00 GMT"
     },
     {
-      "titulo": "Fecha y hora confirmadas para la final del Clausura entre Rosario Central y River - TyC Sports",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWkJBYTd4YzczRXFSUXJuUmU0RkZpRU81Ymh4aDFCd0pfUUJEclE5SDhVdkl3blk3SVZ3TmNwWjhZLVFuVENMMWw2emdzSVVFZUc2c1RTaEFiSzU5b25TVkk5S0x2ajJ6dDEwdEdWSGpBMkt6dlhWQWtiLS13WV9ZV0FVSmFxNGk3VjN5VlIxWV94LWl2OC1NbVA1b0RtWG9IbGJOLW1MeEhaN1VRS0ZnX3otVmpKazZGWTJ2VVpuNA?oc=5",
+      "titulo": "Tras su salida de Platense, Martín Palermo reveló en qué país le gustaría dirigir - TyC Sports",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNV3FIZ3VnNVRXUkI4RFJLbWtpNzZLOFFMOURHTFRlcTVfdlB3c1ZMTy1pWjMyR2IwZVN0UEYzbEZhTFJZZ1o0QWNaM1lZZzdYdUxXOVdKdGVhREtDRmtadzJzYUg2UWFnT3hRYzAwVUpuemNIUUlndHpjdnBGWVA1M2hkNjJYZDRaSmtUSlFBZW5qbWQwckNlYW5LUkFEbHJfRXZ0SGo4ZEZkLTgyZTNzdmZBOWhJSnVIclAxS0VleEJqT3NOb3hBVGhfYmlrblZtc1FveTFiOFo3eXdmeU5tV3BMdw?oc=5",
       "categoria": "Fútbol argentino",
-      "fecha": "Mon, 07 Dec 2026 21:36:16 GMT"
+      "fecha": "Tue, 08 Dec 2026 21:14:37 GMT"
     },
     {
-      "titulo": "¡Talleres venció a Boca y es el campeón de la Reserva! - Olé",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWi1vMFlaTk1vdmpSb2hsSTE2UXVhblF3OU8zQXhFZ1FyalRGMWRfanBoQmVzR0FBTURTQ3VrcV83SW1hNXp0cVE4RzRyemc4MmcxcDY2ODRuajJENkpQSlNic2pFM0FJbmlkR1hWSjZna1dRMk9HX1dCNDVBTFJsTlVDdm5iWTYxczItUGNpYTVxbENLb1JiRjJTOTVJNjdUckJxYVFoeXYtWktCVEJZNlp4V3RCOG00LXdjd2plYnRrVmRueTZxZVZqMkdVempJTDlEU1Nza9IB3AFBVV95cUxNdGFxWEFIclU3R0JnVWFSN1F3MDEwaWhWVFJ5aVByWXI4azFHazZmc1c4MDUwZjg4STRDWm5DUU1hRE5naFBORTBIT0Z3eUNiT25xcU1fT2tmWWJmSnBfZmJmbTZyOUdtWl9QMjZNM0lrbzJSU1VRczV5VmhKWTNOQVA0TDZFaVdhYTBfamV6WU5mNFI0NmFxSUV2M3lKWTRDYjdUbGtQMGRrNU5LMHdnNTNLdTFncVJ6VnRmcXlLdlRJNmxCZFhWcjBoZTRwZzJvNUtPVFJKWk40bGlK?oc=5",
+      "titulo": "Cinco hitos del fútbol argentino que ocurrieron un 9 de diciembre - MDZ Online",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUVZ3Y0VoSE95YU1RY09uR3RJRGd6RndfVG91SnV0QzVxYWhweDNXYUpmdnpmMzZRTFRrRUVCNTBWNzNiMkQxd0dCMEI4NjNyeGNlREM1TTlYZFQzVEpsXzVaSVhGVVhGOUlKYmlCaWlGQXRnMHU1MHdfRFV1UlpvMGhsUzJ0RjhLeFpkZVBQX1pDWFFWczFyc005Y2U2LU40RXh1SFR3aHFUSXdfMkxjYkVma25jdWJZRVBn?oc=5",
       "categoria": "Fútbol argentino",
-      "fecha": "Wed, 09 Dec 2026 00:34:47 GMT"
+      "fecha": "Wed, 09 Dec 2026 15:15:16 GMT"
     },
     {
-      "titulo": "La Recopa de Campeones, el primer papelón de Tapia con el calendario del fútbol argentino para 2027 - La Nación",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPR1M3Vk5zc2U1OHNaSmREVXg2QXRrMXdRdjF3SDVRQUo4aENUOEI0d3BzZ2xoZlhVUEdmbjIxNDVDSFBibFdQMjZDUlBfdEtIMVY1OE1aM2xlalhhaG5QNV9tSWx0UG9zeTUyX3QxNk1RWWpSemJERlo5cUM5U2NNSE5iVm13dEFwbkh6TVBvY09xbmlVMmdwN0FlZS1nS1JJZF9fQ1dYN0phdDFOUGM5c3hfNDdCbWxSLWV6aEpKM2NiZ05Yc1h3N0dfNTgtdFh4ZnRHZEx5bU5sUm9yZ1RVY2ZaM2xHWWd2anc?oc=5",
+      "titulo": "San Lorenzo, entre los abonos más caros del fútbol argentino - Mundo Azulgrana",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbTh5ZE5acVRLaGxlc3NTWVRZekNqOTh3MlJMLVZBaVcyazBWbnlNa2d3Z1c2UHNCa29hUXhQd3JzbEI1MUczWEg5LWhYQmc4QXE0M1djcDlReFVvWGlZMUpuaFFPY2gyZVRuRGtKeHl4YW13eEY1Q2Rzc094QVctY3h2b0ZEbzIxanJ0T2ZsVEJscXhsUWdPWURfNjhQU05KWThwLXdTQ2VMQjFWUnQ5ME5YZzVrV1NvX2FnTQ?oc=5",
       "categoria": "Fútbol argentino",
-      "fecha": "Tue, 08 Dec 2026 20:40:00 GMT"
-    },
-    {
-      "titulo": "Fútbol argentino: un año de campeones y la final del Clausura entre River y Rosario Central - Cadena 3 Argentina",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWEzTVc1UlRrckZzRzJGYzFuZ1hFYzlOZXlONGJXMjlfcDd4MVNfWUdqbE9nckdPYUROeVZNdl93dXBFaU5lTkM0MGFRVDMyTmh2bmVqSkJYMThQUlhScE1mR05qQ3luZzFOcHdkSTV5OEFld2JiV3Q5TVNvTEJmYmJwMS1jWk5EQWZqVGwyQmZtdGo1ZWY3dGxKM1pfMUNSNUhsUlplaFlCVURfdTA4bkNqLTROc0pXanQ0WHU5R0dWX0tVaHBCQ1FZaU5DVzhiUDhaNtIB2gFBVV95cUxOWklVZ2lGaDEyRThsSkU3aXBvZFBJaEl0eUJlbWo1M3RwVjNtY1BUWGVWT2ZWVmQ2UlVxbm9qcmdlR1FXbXFNajdXUVV0dDNHRFcwSmctUmJweUt2LThtZWlFZjFBc3E5dDBRU2tjMWZ6Q1VxUjlJdENQLUpyX3I4R2VLOW1YNEVlTVJDUUJhTy04ZHU3RWFCaTFQN19kWXFEZk41RUZHU2d3LWhGSkJDdzNoXy1yWVNzUFpfdWYxRnhSMHNPa3lIYXU1bGJkWU9NWmF0TWt0bW9hQQ?oc=5",
-      "categoria": "Fútbol argentino",
-      "fecha": "Tue, 08 Dec 2026 13:09:50 GMT"
-    },
-    {
-      "titulo": "Benedetto se reencontró con Rojo: ¿un guiño para regresar al fútbol argentino? - El Intransigente",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV1JoSzFiNDJ1ekk3QlhFaV85X3duNHpvM2w2dDlIeFNiTGc0NG8tTUVSV19femlVTXFEWGxpelFuWFlLZzR0R0MwRzQ4bG52NVlGTTVBcjNXbkVtd2tFTWlkWnB0TVlJXzFEaWxWcTJPZmhkLTRSNEZmNlAxakl5azVIcWpXMHZRWFNJWkkwclhkay0xeEtHZUROZHhHdw?oc=5",
-      "categoria": "Fútbol argentino",
-      "fecha": "Tue, 08 Dec 2026 13:19:53 GMT"
-    },
-    {
-      "titulo": "Casco no seguirá en Colombia y podría volver al fútbol argentino - Análisis Digital",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkNqT1M2ZEVYV2J1dHZXUkRpYVdSWWtjZG9MOWQ4d0FqNmRtNTg3dE1NQVlFbS1MWW1iSHl4cWpva1kwa1oxdVUtLTF6elZrQlF4VFVUY2QwcTNmUC1CT0JTVFJnQXY3R3ZuQmFxZllaanIyUzkwMWhDWjJra01MSGNHR2lISGVXazBTTFk0TG1iYlV5Q1ladXdOUVlHNzBVOXdaOW1acmtzdnZSOE1pRGQyc0ZPbHgzR0Vr?oc=5",
-      "categoria": "Fútbol argentino",
-      "fecha": "Tue, 08 Dec 2026 13:13:03 GMT"
-    },
-    {
-      "titulo": "Leonel Flores está en el radar de un club importante del fútbol europeo - Agencia Noticias Argentinas",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbWtrU2FtdUhnN252c3l6cmJRX05CNnY3a0g2X29KUEZLUHFqZll0Z3owNXZYbHgyUlpTTzg2a0paajZzTTQ5ZEJOb0lUTjBUNnFZQVBHVm5xU0xnTjF1MEZaNjRuSzhKT2hvdC1tc0E3MzdpRWoxRnB4ZHBSWWhkV2JYUkZ3R1lWbVZVeFc0Y1YyT1dobE1JUEZvVE9adlItYVZoVlVxV0VXci1PYWtoR055akF0VzdnamdHVDVmMldNb3BwZTJiV2VkN3g0aXlnRDlj0gHiAUFVX3lxTE80NnJqRlVZMmJtd0NKVmVYS3ZiZEJ2QXpzWTA5MWhGU0lxdkNNSjh2eV9XcXBQaW9WamtJTUhrUENLYXlIc3lscldCemEtbGVKR0tINEVSbVFZSU1lXzRtS0h6X0dhOUFvZEg2dWc2TG52anVIYnctSFVIdXBEMWpNZWYzaTZTNzZLZ2ZsbWlNR0VJTmR2akxFYkZkb0EwdHZKT21KMWFmcHIyTzJsWkxnTUZGV2xZQ2U0ZVRnQWtUenc1ay1tYVlwdHpPTlYxS094TUlKcXNyeGpjSWtEa19Lcnc?oc=5",
-      "categoria": "Fútbol argentino",
-      "fecha": "Tue, 08 Dec 2026 17:05:20 GMT"
+      "fecha": "Wed, 09 Dec 2026 19:12:46 GMT"
     },
     {
       "titulo": "Independiente le ganó 2-1 a Argentinos en La Paternal y avanzó a los cuartos de final del Torneo Clausura - TN",
@@ -56,28 +56,10 @@
       "fecha": "Sat, 21 Nov 2026 08:00:00 GMT"
     },
     {
-      "titulo": "Todos los campeones que tuvo el fútbol argentino en el 2026 - San Juan 8",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObDgwNmhYeUI2bEdBc1d4LWNHcHBqU1hUcEE0dW5Fbm1yclJsWEl2U1R5b3lHRGF1WWg5SElaVXVreExuVHctOU5EYjNuUzdveDJpUFJneElib1RUU1JVdTdBQlpwN3l5ZU5TSTVSNy1VeXRLZVFsaWFZT0VtQzlOcXM0QXMxM2hxUnE4bG8xbWJudUlsMnhPZ21MSWx0VDQ?oc=5",
+      "titulo": "La cruda revelación de Paredes: \"Llegué al Mundial con 2 desgarros, Scaloni me dijo que no me llevaba\" - El Gráfico",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY190amloY1JrNFI5YkJYSFZzS3FURWVvdDU4U1B1NUc3NE01SlQ3OExFdm81U3BPbTd4RnEzUlFVODBYbFhBb3VXU0FZemU1bWJsUXhTLWd3akUtNHZoaWlxQWs2Q2tKRnVVX1FwUi1ZSk9tMWI1d3lGYnZUVVg4azhTQmVuYThwQ0pTTDlLWHQ1MVZTRGo3MXMyeG5oeU9Ucno4V0ZUYldoZTA3QjVnWVVkRUZHMl9DNjF5VnROZ19hcnBKNkxXZEcxcHdJdzUtRkFiQW5lS3RranV0dFBFTTkyRC1CZFBlUWlqVXRxTEFKdw?oc=5",
       "categoria": "Fútbol argentino",
-      "fecha": "Tue, 08 Dec 2026 15:19:00 GMT"
-    },
-    {
-      "titulo": "El ex multicampeón con River que podría volver al fútbol argentino - TyC Sports",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPckZGdmtlSWJFdU1JOTRoV0ZPT2p6NW9oWThyeGwtMmlTM2VORWNTQnJCdlFKd2RCVWg4cklCRWdlT2VsTkE5WEdqaTZnemxiR2FEeXVrSDduTmtjRzB1bmJPQUxCcnBVN3hORnBZRHlaYnBJNmlxeEVweDNJc2pzcmN5c3Y5QTBTb2U0cmp6a18yR3MxVHRBVTlKNDBja2JPNi1Yc095Nm0ySVNJcXI5bFE4dVpFQTB0QUZQb2d3?oc=5",
-      "categoria": "Gimnasia",
-      "fecha": "Mon, 07 Dec 2026 14:34:39 GMT"
-    },
-    {
-      "titulo": "Milton Casco volverá a jugar en Argentina y ya eligió club: «En enero vuelve» - El Intransigente",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUXFSc1dXWDZEMVV0cGM5SVFKbG1TYU1PQTRlUU1VRnVHSUtJUkJmNFpjYWM2dDFiX2xtdVpucGlVeVBIdEMtM3FVbjRDei1UVUFqbko0cHYxNkF0NVc4OUgwem9QRU96SndCcjVkdldyb20yMnJMcld5NnV1c1lqTE5NQjRvUTlyWWdTR2VGZGRyYS1WQXFHSEJVanljT01PcXI1S1hVZ3BZekhTanRR?oc=5",
-      "categoria": "Gimnasia",
-      "fecha": "Mon, 07 Dec 2026 15:30:43 GMT"
-    },
-    {
-      "titulo": "El futuro de Milton Casco: no sigue en Colombia y podría volver al país - Diario Huarpe",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLXhaaG9CVF9wdTV4ZjJONXljSm9LbEJ3WXhGWXN0QVp0elpRbHAybmdXdGNsU2NEb0RmakJVcDFIQUl4akh2OXNLNTVOWDFXTUxmV3NRQ1ZvOU1fNlBTTmJ0RVF1Mk5lWVI0cDF1MF9zTXg4S3Q5VzE1eThYczl2Z1NzbHFoNHluUjRtNDRoWDQ2dXpiZE5ZNUZNOEdOaHd4TkFCc3U2SzdzNHh5cFJQSGEtSDdrSTdsc0E?oc=5",
-      "categoria": "Gimnasia",
-      "fecha": "Mon, 07 Dec 2026 15:50:05 GMT"
+      "fecha": "Wed, 09 Dec 2026 16:58:46 GMT"
     },
     {
       "titulo": "Por qué Gimnasia va a \"hinchar\" por Rosario Central en la final ante River - TyC Sports",
@@ -92,10 +74,28 @@
       "fecha": "Mon, 07 Dec 2026 12:27:34 GMT"
     },
     {
-      "titulo": "Ganó todo con River y ahora podría volver a Argentina con la chance de jugar junto a su hijo - TyC Sports",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVVNGNUlhUjBNTUlfckdzZzQ0WUZPX29iRDdmaEtCb2RSZC1kZnY0Wm5yTzFMdEVROEFLWGxxY29UZ3htNjBhemsyRnA1b0k5M1B1UERjUHRlZnFNc0hvNjkyb2RkejBVZ2hBcUV4M1l1NnVtaURCUGNYMl9PLVJaTmxDbGR6QmFON2VGODlNOVBKRnp3TWdod253WmNxSTBLQ0JXQVN0ZFhvWEpZVkdHLUd6VHZSU3FQYXFRRUFxSG1NT2VMTjVXb01tTW1CQnVMbDhzODFXVWJKLUNQWkZ0RA?oc=5",
+      "titulo": "Gimnasia de La Plata realizará una clínica de fútbol en San Rafael para captar talentos - Diario San Rafael",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSFJpZ3RDVXptOGNjUnJKRC1NWlZmMHQ2dnFOTXdtTU5nczdvZFRSNC1NSmpjbHlVTTMySnBtekVuVW5yUnZPa05VT0h0UjExQkp2dllqQWFxZkZ0MlJaTFlGRlZ6TlloSExvNjNsdEx3OTBvd3F5RVJvVFpEaFRuZGNxTGh0QU10U3NNOU5pVWthb04wbU9UWE9ZSlBnQlFQenlhRUVSa0tLTGxoSkxJMk5VaWg3ZjctYUY4?oc=5",
       "categoria": "Gimnasia",
-      "fecha": "Sat, 05 Dec 2026 22:45:25 GMT"
+      "fecha": "Mon, 07 Dec 2026 09:21:00 GMT"
+    },
+    {
+      "titulo": "El futuro de Milton Casco: no sigue en Colombia y podría volver al país - Diario Huarpe",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLXhaaG9CVF9wdTV4ZjJONXljSm9LbEJ3WXhGWXN0QVp0elpRbHAybmdXdGNsU2NEb0RmakJVcDFIQUl4akh2OXNLNTVOWDFXTUxmV3NRQ1ZvOU1fNlBTTmJ0RVF1Mk5lWVI0cDF1MF9zTXg4S3Q5VzE1eThYczl2Z1NzbHFoNHluUjRtNDRoWDQ2dXpiZE5ZNUZNOEdOaHd4TkFCc3U2SzdzNHh5cFJQSGEtSDdrSTdsc0E?oc=5",
+      "categoria": "Gimnasia",
+      "fecha": "Mon, 07 Dec 2026 15:50:05 GMT"
+    },
+    {
+      "titulo": "Milton Casco volverá a jugar en Argentina y ya eligió club: «En enero vuelve» - El Intransigente",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUXFSc1dXWDZEMVV0cGM5SVFKbG1TYU1PQTRlUU1VRnVHSUtJUkJmNFpjYWM2dDFiX2xtdVpucGlVeVBIdEMtM3FVbjRDei1UVUFqbko0cHYxNkF0NVc4OUgwem9QRU96SndCcjVkdldyb20yMnJMcld5NnV1c1lqTE5NQjRvUTlyWWdTR2VGZGRyYS1WQXFHSEJVanljT01PcXI1S1hVZ3BZekhTanRR?oc=5",
+      "categoria": "Gimnasia",
+      "fecha": "Mon, 07 Dec 2026 15:30:43 GMT"
+    },
+    {
+      "titulo": "El ex multicampeón con River que podría volver al fútbol argentino - TyC Sports",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPckZGdmtlSWJFdU1JOTRoV0ZPT2p6NW9oWThyeGwtMmlTM2VORWNTQnJCdlFKd2RCVWg4cklCRWdlT2VsTkE5WEdqaTZnemxiR2FEeXVrSDduTmtjRzB1bmJPQUxCcnBVN3hORnBZRHlaYnBJNmlxeEVweDNJc2pzcmN5c3Y5QTBTb2U0cmp6a18yR3MxVHRBVTlKNDBja2JPNi1Yc095Nm0ySVNJcXI5bFE4dVpFQTB0QUZQb2d3?oc=5",
+      "categoria": "Gimnasia",
+      "fecha": "Mon, 07 Dec 2026 14:34:39 GMT"
     },
     {
       "titulo": "Se juegan las últimas del Clausura y semifinales en la Copa Federal - Club de Gimnasia y Esgrima La Plata",
@@ -104,28 +104,40 @@
       "fecha": "Tue, 08 Dec 2026 21:22:08 GMT"
     },
     {
-      "titulo": "El fútbol Infantil despide la temporada - Club de Gimnasia y Esgrima La Plata",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xYi1mNWdpMW9CZEk4dFhPYjl3ckNkZkNETDRFdl9NN285Nnl5UmZJQmxRaktyUHUxZ3lQZ0V4QU4zNWM5OFFOcWc1SXhMOW5BWDB0ZDFGYXpfMHRWbGQtczZuSVZOR3RvWVZaYTJRU2c4X0RYTTFN?oc=5",
+      "titulo": "Fútbol e inclusión en la Unidad 9: cierre de actividades con un partido con Defensores de Cambaceres - Servicio Penitenciario Bonaerense",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQR3pmS3psU3lsYTlWZ2lKR3lGVEhQcnVNcHlSZzU0RXJnb2gyNGNwZFB6NGhfVDRKS0NhWVZxMW82WW51RW5vYjhGbDM2dHczWUFDMmJNZnBpZ3R6SVQ4YlkxdmNoRGV1VVdQeWFTR1B0VXlZTnlpR08wWFFoMEdZTEFabjVENWxBcklVdGcwT3FYd0xNMDBjZWNmNEFJOE5qckhvdHo4RUN4WndOdnBJY19pVTFHSmtmWG5KX1pUNWIzZk9XWGc?oc=5",
       "categoria": "Gimnasia",
-      "fecha": "Tue, 08 Dec 2026 18:38:24 GMT"
+      "fecha": "Wed, 09 Dec 2026 14:37:36 GMT"
     },
     {
-      "titulo": "La lista de 28 futbolistas de Boca Juniors que volverán luego de sus préstamos en otros clubes - Infobae",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMTd1ZU5nbFdFQjJmNnZsZXZlUXZlRFdES2dMeFBlWWRvc21JOGNwNDRFM2xGc2t0a08wUUZJUHVtS3d4SmdTeEJmWGtoVGRYN1RjTjVLVHl6anNvdTdsRkMyOGRRaS1EalJ6RHJSMFI4dTIxZFBDU3o1a21HcUFBeVlITDEzR2c3akIxeERlMXdZRWo0TXQ3T2hoZkY2WG5IOW9lVTdEazhpRHpTUmNNd3J4TERRU2s4M0JkNWotal8wblRNMmhYVEtwdHhhSmE5R2oyS1Fn0gHwAUFVX3lxTE5NVnVlVDRWcFEtVG9vcnRqNXlKM0FnRjl5aWNaSG92MmE5eFdVdGFCOFBhUXVDaF93b3B4WU5TXzdrM3Y4enl4S0xQS0dielRsV1cxeXhiVEZPbjJWcUo4cmZTMnM2dmJZN2NJRzY1WEpBYzc0OHhwaG80aHZBWVlqNEdvb0tVb3pkMVlzYjFOOW04QldMZEdrRDlRemF0bzhSelJ5ZVNvWEZKa1IzX1poM00zdnYxdmRJWnh1SDhkS1VmWDk5Rnl4cjdpczFBNWF2cm1PV0VkU1pEa09uZVBhSUQtVVhjdGl6dm5jd1lpNQ?oc=5",
+      "titulo": "El entrerriano Milton Casco podría regresar al fútbol argentino - Plaza Web",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOakJrVXl3S3JTNXU1cXJwZ1ZXcC1FdUtidU9ZR1FaaWY0bHI5UV9raXVndjlFdEVUa19lZTAwZ1R0Qk1Tc24xdFppR3JOMWNsLUtGcFhEaU9rYkdUNmJQRmJYYlR2cVo3Y3ZLTVFHcVZCUjROZXIyVG00TWFBaEN4Ql84clp4LW02QUl5VDd2MzNVUQ?oc=5",
       "categoria": "Gimnasia",
-      "fecha": "Wed, 09 Dec 2026 05:53:00 GMT"
+      "fecha": "Wed, 09 Dec 2026 16:13:30 GMT"
     },
     {
-      "titulo": "Casco no seguirá en Colombia y podría volver al fútbol argentino - Análisis Digital",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkNqT1M2ZEVYV2J1dHZXUkRpYVdSWWtjZG9MOWQ4d0FqNmRtNTg3dE1NQVlFbS1MWW1iSHl4cWpva1kwa1oxdVUtLTF6elZrQlF4VFVUY2QwcTNmUC1CT0JTVFJnQXY3R3ZuQmFxZllaanIyUzkwMWhDWjJra01MSGNHR2lISGVXazBTTFk0TG1iYlV5Q1ladXdOUVlHNzBVOXdaOW1acmtzdnZSOE1pRGQyc0ZPbHgzR0Vr?oc=5",
+      "titulo": "El 'Mono' Insfrán y el saludo al héroe de Argentino Juvenil: \"Sos un pibe que entrena mucho y ahí se ven los frutos\" - Infocielo",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVks0UTMwR29vMm9FeVNNQXI1dlZIOXh5VzMzMWdneElXX3RScHMxT3hFYWxielRnUDQ4aXVrU3Q4MU9XNVRlSkVzRTJ0VTZkalgxZnpQT3RqdFNzUUtSTWJJS1oyajRVSWJoOWhxUmxTd0NXNnUyeWFRRGZ2QkNPVktkY1pCSEtNN0hDbzdGaHAzMjFRSFQ4MmxoS1lHb2RoSHlkZUxWOGwtcVZmZFZmSWhaMTVIeDhndVFFai1feDZzQVVRNDQ4RGIzMkl0V0FVSEpfRXdldll4WHhFbWFZ?oc=5",
       "categoria": "Gimnasia",
-      "fecha": "Tue, 08 Dec 2026 13:13:03 GMT"
+      "fecha": "Wed, 09 Dec 2026 15:56:49 GMT"
     },
     {
-      "titulo": "Cómo será la venta de entradas para la final del Clausura 2026 entre River y Rosario Central en La Plata: d... - La Página Millonaria",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOa3V5UFNwai1UbHFmU1E3bFJ2dzZlY2JwS0NIY3V0dFEwdTFUVkhLZ3RoaEg2cGUtVUJ3QkJUaURhXzBHb0RoSGUtNEtoS3lZTlpHMThKMGE3M1ZmMnJrby1aN0FzTUh0Y1hnVHhRT2JaQ2FFZm91SlEtcTliUXE0SlhoS1JaSk5adVE3UHAzdUJzWnVZODhtVGF1ZE5WQU5jMTZjMU9lTHBWcld0b3hZeEtQVGVXNmxJM1l4OF9IbU56TUxtNTdNbkhLbUZ2Vl9qODlqeUxBbUNDbUM5UlA2YW41SWZ3bEdBdnlkLUdjU2FEd3JUbHJuZDVPeUJLRHFlZS1NQTBFOXd2OW9ZMUlvc3FhRDkyMWFTangzNHZtaUJaZ9IBpwJBVV95cUxONTFxbmNNQ04xOWt3SklBMExVSUpfVHRTanJUYVZaT0MtLTF0aXc3Ml9yLUFuRnhhNTAzMXRDRXBHTVJSSzB2cUxKRUl0dEFJOG1KZk1FNmdCcTBCcEVKSjBvT3JKWEhvZE83dVZ6c1c5Q0t4U1h3YVY3dTNwSU96bE94S3hBZUZ3cjNDN2ZaQl90aXhTM1lOcy1xWU9GOFJnQUFmY0xTanBQWkRGcmM3QnJPTmZ6S0IxMm9ZM3I3RXRFTDMzcTZmQkVCWnVDS2RxYjRlOHEzMU1QWU1FcHp5RHV1VjJvVzBXU3VZUUZJNFM0VFgtdXNLeWtmN2VoQ3QweUp0WnYyZ0trSkJqTzVteDhJSldCejZUdHgxcGtzSWlmdHZwam84?oc=5",
+      "titulo": "Entradas para la final River-Rosario Central: cuándo se venden, precios y los detalles del reparto - TyC Sports",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQUUxSXZic0pRRGx2b3l3NDJKNjQ5S00zclBndHhZQVBfLVNKa04wbUNaUTVXWHJDeTdxc3pwRTVYS2hNaDVOODZwbmhFYkNOdmI5QzVCbVNjM1dVT1Jja0tCZFBMc1Y5bzdVNExxdUlSaU5IYkpjM2NyQmlhQ0t2STBFdVdKdkwtWFA1bGk4elZjNFNvbnVMNm1iN3Y1T0ZSOVhSWG43WjBBc2pVcjljZHdpbTRCal9aQWR1ZEVfQjhqeGdvZDczdU9HU0psbUExbmc?oc=5",
       "categoria": "River",
-      "fecha": "Tue, 08 Dec 2026 14:08:18 GMT"
+      "fecha": "Wed, 09 Dec 2026 02:27:31 GMT"
+    },
+    {
+      "titulo": "River goleó a Independiente con un póker de Ángel Correa: 6-1 en el Monumental, a la espera de Boca o Central - La Nación",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMER5MFpqd3pOYXlsb1BPU2c0MDlUYll3NFJ6aFZaamFPNmFOS1RHMVhBTXRTQlRUNFdVWHI3MWdvNFZRaVBuWVhxT3BKQ1NSTkNkOW5iMllReDNNeUNQdlBza0dMekxrSy1uS1JMbUhRR3RpaUtiZnpKVjF4dmFoa3FkdzZMOEFYWVg5VDc1cnU?oc=5",
+      "categoria": "River",
+      "fecha": "Mon, 07 Dec 2026 00:47:00 GMT"
+    },
+    {
+      "titulo": "River goleó 6-1 a Independiente en el Monumental y es finalista del Clausura - ElDoce.tv",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPMTgtTUxjT09UN3FCMW1XbENTeTNEWDAzZ1cydmxRdmQ4UWFWSW0taUNXN21KNWphLTk5WlM2UDROLUgzNXJVTVNIcGZLZEIwblNVTzJpc2tzWXhzRXhMMG5KV3o2N1VoMEJ4dV9RbXNWVVlYTVZUdW4yVkVzMUtiRG9oSEEycnlPRkMtakVxQm9ZaHZMNXRlVE1malRrRFJhYmNvcGNtTUNBTTdPR2ZScjhFUy1KVFkzMFFxZDRYQW93SzNxVUNKM1pSdUo2VTdhLWRVLWpuM2tYOUw4UGs0TFNMcnlKenV1enpFVDhtbm5Od2vSAYcCQVVfeXFMUDNveVBHRG1jUVFOM1Vyb3RUaW9NczlraWY2cHFrakNBV01SdFZ6SGc4THE2d3NhQ1h5ckJ3Mm0xVXI5aWotd0cxN3k2aFVfLUpSX01qdkpWV1hBejlaeGc5NjZtejhTNlJ3Y2EzRmk2VEFMQW9yRktzTUNSQks5LWFnYUROdTV0TWpKR2hEVEtoWU5sVjZOQkJaTzVvZFNNc1dnazQ3cThQQ3pqLW9MY0thOUlORWZNQzlLd3lsUmNJNi10UmdZUFZiNmdtaG92UkE4MVhQd3VRTHRBYTdqcGtsOFhteHl4Q0NGaWtEbkgzNG5fNUpqTGliN056dG9ETjdqQ2R6b2c?oc=5",
+      "categoria": "River",
+      "fecha": "Sun, 06 Dec 2026 23:51:28 GMT"
     },
     {
       "titulo": "Con un Correa sensacional, River aplastó 6-1 a Independiente y es finalista - Olé",
@@ -134,10 +146,28 @@
       "fecha": "Mon, 07 Dec 2026 00:38:48 GMT"
     },
     {
+      "titulo": "River eliminó a Instituto y va con Independiente en las semifinales del Clausura: repasá lo mejor - TyC Sports",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON21DdmVwZ1B4LVl4NDBZQW9RUmp5dUJna2FEb0l2VzlOS0FIRjZBcC1sVkFLc2lfNXV2Wm8ya29SdHp6SndGNzRoRHRGSUtsTFdGNGd4SzVGMzdRLWZxZ0ZuSGxvM2M1cXJzODB5a3JPZENsdUlNWjZiZk5PQXltdTRfM2JWMVdFR0Q5SWZFcWotN0s3U0RmVk1HQkVIRUplakpCMVB6UnU1T0lId0FOUDk2ZHU?oc=5",
+      "categoria": "River",
+      "fecha": "Sun, 29 Nov 2026 08:00:00 GMT"
+    },
+    {
       "titulo": "River Plate hizo una oferta formal por una joya del fútbol sudamericano: tiene 18 años y ya debutó en su selección - Infobae",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVF9VZTNCb280UFYyR0FDQlpxV2oyNmR6U2lBRUpnc2RCVlp5Rmk1bjBHUGw2Y0VzcHBuaXdsQlBvanIyeml4dUhGWTI3TTE0MHE0RUhwaFowMV9RYXFJMVBwTUluUXgwOUthNHczZk1sT3VFV2lkZUx0U1psVjRaU3hwRm5IQWx0YVBUZDBlUktWYmZ3eE1TbUFuSTF6UnBLdEdLVUNqanlmNW4xZmFfSTluX28tdmpVdlg5eVRIbEJvS0ttVkVFbW1yYV8wLXZqa09vM2VLTjdpbjYwemJ4QTQydDAzZTNOSHlncC1XWdIBigJBVV95cUxOQUtlUzhXMkVaekhXQWlMTVhUOWVrczlybFlMcS1udW1FVmwwdTdGS25EQXF6RFR3eHhNRUQzbW9rN2l3b0dvajhpdTRaNVJmU0pwUzBIeEhHYXNiZDNJRWVNcFFDUDdnV3QzRTl2RzNYRXY5OG1ONEF6LWRSbjBiWGZvVUFxcE10R0c4LXUybGNSblltTVhtTkVualExX1AtY093Vjc5eGRDaDc2bkZEbjctMFpDTDZWQldwUW42VFhiZWdlRmVKQmYtR0FwOExrMWJlVjJRWjlwTGwtcHBEXzIxVGF0T0w5Um13ZzJmbjIzd1pfcmlJVjF2bDlmS1NwbXZHY0xmQW9qQQ?oc=5",
       "categoria": "River",
       "fecha": "Tue, 08 Dec 2026 00:33:00 GMT"
+    },
+    {
+      "titulo": "Santiago Espíndola, el juvenil rojense que gana terreno en el equipo del Millonario - Diario Democracia",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMGd4VzZHblV0NlF4Q1JxdDVyVGtyZGtBc0hTU2ZiRnNZeTUwYTNRM09HelZRRmVCX2lGSHd6VzE4ZXRySU4weEdiWFVyb21heFMxN0tIUlFsVkgzbjhVd3l0N3NSeGpfXzhYdkFWV3phSHJBLU5rWGxtUGZ1Q2ZRQU9YYmVidl9yeG94WkRlVkhLVFJiaUpab0VoWnI4VkNMTkFTLTZVemhkekRiWW9ZdllR?oc=5",
+      "categoria": "River",
+      "fecha": "Wed, 09 Dec 2026 14:27:17 GMT"
+    },
+    {
+      "titulo": "En España aseguran que Arambarri tendrá una oferta de LaLiga para dejar River - Bolavip",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT0hXY3dWMV9JWExSazhWNkNRN0RZMUJsU1duRkZMaGFwa0N4Tm95R1lMYVd6b3RpMHA5VTFzVHIxaEZJYU1MLUhKOXotd2Y1S1FRcnpQNGRkNERFaXM3V2JnMkYzN29KMDB2b3BleXJQdk02Y0FNYlBXNTRVbGVfMElWN2NlWkZzaG1zejNHM21YZm1XdEZ1ZVlHbFc5V1dRam5CMHZGVdIBrAFBVV95cUxQZDRnMkdZS0RBNUQ3WjZPU2ZHUXFhN0ptekt6VUREYzdGQ1Q0ZENOaDVEb28tLXBadFVhSUhxRnJzQTU2eS1PVkplN1pkQVhwcUR0ZGhfRzJQMW5mMHlaNzFBRWRGYUljdlVoOXE5S1NDVFJWSWxtdlBQT25IcGpXaXJwU181bXR3NWs1N2JtaUNPRlZqVzk2bUZuNlBtMlhXTFB1TTVGcmFMZi1D?oc=5",
+      "categoria": "River",
+      "fecha": "Wed, 09 Dec 2026 09:23:50 GMT"
     },
     {
       "titulo": "El fuerte cruce de Leandro Paredes con un periodista de River que lo acusó de no querer jugar la final del Torneo Clausura - TN",
@@ -152,40 +182,28 @@
       "fecha": "Sat, 28 Nov 2026 08:00:00 GMT"
     },
     {
-      "titulo": "La historia detrás de la decisión de su abuela que alejó a Santiago Espíndola de Sarmiento - Diario Democracia",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc0xmRnUzRVJJMEpaYWRoNVp4aU9pTl9OYjI1bzZfQ196dXhFYTZTMFNqS2M1VU9tVWlaTnp5OVlCV2VybTRPbTZCODQteVFpakNyVkpQdTRBNTJfYkc2M3NlQzV0RWpMWG5qcGY2eGZDYVlWVVpjVDVPa05jR2puQjl0ZlJ1Wm5vLVZjSWl2RGJEbXpEZXAwR3dEUlFlUzI2M2dGTmN2T2pxSGNlcmIyb1pB?oc=5",
-      "categoria": "River",
-      "fecha": "Tue, 08 Dec 2026 20:49:09 GMT"
-    },
-    {
-      "titulo": "Luego de la goleada contra River Plate, cómo avecina el futuro para Jadson Viera como DT de Independiente - DSports",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNb256eGxORy1COVlwSmJJNU1DU2FZM3VraUtaaVNxWGU3OEozUVg0MmpjdGNHbTlSU2VSSk95VG9wWTFXZUxWRDVwV29SV1BtZlpoVk53eHF3VVRtazBZMmxlU2RjeTVPY3dNTnI3Rk40cE1vV1QzTjZJWmZhdkQydFVmMmpOcWdSQkNJQlRMT1FMVkhyM0duWHh3bkV2aXNzUmI2bmRUYkwtejJ0Z0x3bDJUS0loZGx2dmlNd1FCQ2ZxSG5uMmxBNGsxSXlEQjFvaFNPcXEtakpDY0R1cGVYM3Z5V1J4dlRWWXFRdW9pSjFZQdIB9wFBVV95cUxQdmtaS3pfbFVWd19wdjlPSUU3TXNCbTVJYTBUQW1naExOd2tTeGpqR25laHJYZzRhWGRtU1FrX09oWFFmU3dhX25YVWtiVDlvc3VTQXEwd2lPYk1Ec3pPaDBvbko1ZjUydDY2b1B0ZEwxU0dJMUVMeU8yX29XeUd4clJ3OG5iSy1JVnYyV3JhdmlfUm9UdlliNDh4Z3FPVGFINTN2Yk04R3lqVkRCQVhNWXZJVVlFWktoTkxyX1ZsNUtVdUptVTlTUmJlZ1lMLUVpMFBMSnBzT0FYblhUNzBwaXQycFJjX0RmdlhaajZJNHlBbzBYWDBR?oc=5",
-      "categoria": "River",
-      "fecha": "Mon, 07 Dec 2026 18:49:22 GMT"
-    },
-    {
-      "titulo": "Entradas Final de la Liga Argentina 2026: cuándo salen, precios y dónde comprar - TyC Sports",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVmZTQXFndU9KR1VBUm01SnFTQWJkajhUUmdBaS1wS3A1QlpXRDg2Y2FmZ0tSZ3lBeHdBNkJlZ244NFpqd2xIVnB1Zmhmd2F0TTNyVElEQV8zMmZxWVh6Z0tkdnhHYUlxampDdENsMTdEUTRIT0NqWTAxZXozOE5CYlZVdU15WFI1YlFocEE0ME0tYk1Rc2xZNHNZQ1FIOWZfcF9hcTRZaWRjUjU2UEhubmlIMjBjeFBpUVNtaGZ0cFR3UE9JRzB3VDRPRjA3YlYyZE1VYjdObTdqNFpxdVBmeWVWTXA2MS0xdkItVDRZblRVcHFpUVE?oc=5",
-      "categoria": "River",
-      "fecha": "Wed, 09 Dec 2026 02:28:03 GMT"
-    },
-    {
-      "titulo": "El antecedente con Yael Falcón Pérez que angustia a River de cara a la final del Torneo Clausura contra Ros... - Bolavip Argentina",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaHlIdUFuOGtVNTk4dE9fa0szYjdoX05YRmlucFBpblVvSWc3WUdXUmlLX3BRUGxtaURuVE5ZemJBRHlxX21qYmFZQW1VSXpGMDJSazRJZ3J1THNScTZtM2dBUG1FbEN0bS1RanhzaFBrMW5xQjU0bmxueFJpNkFMRXE0QmR1SDhIbHZrYzNQbjYtbWFkOGtHTk5CNkRZUnF4N2RRbHdSdmZTYjV0WE5PQUsxdkE3WGhTelNlNXZGdFN4RVIzb0g4Q0RVY0hlZ0Vkc1RXWFZIc3FRNkxVeFdfM2RYdUVqazR4OWdNVlQwQdIB9AFBVV95cUxNRjlTWXd4ZFBzWVdGR25nZE9oMGJYTGVaVWkzQUJUZV93NVJoaXBaTXRnaGk4WW0wb01ZRWRmaG1rVFBOcUM5eV9ZOFNVVU1KOUVNV1FKZFpzSDRsdk9GbHZySWluU2hkZUJlbkZNZll2SXdoSmE2R202RDlXSjlIdG5YSmRXTzBiaElyX3I0aU1ZeWNMY0NtTzZzVjRFNlh4VnJBRmJBY3lqREdQemQ0OG5UdTgzR2ZsREJOdXpvUk9wcVA2dlJGSE9iQjFJc3FVOVFDMHhvWlYxWmczdF9rT2ZNWHpZNUlaVmh3eDBpMFZocDZx?oc=5",
-      "categoria": "River",
-      "fecha": "Tue, 08 Dec 2026 20:51:44 GMT"
-    },
-    {
-      "titulo": "Cuándo y dónde juegan River vs. Rosario Central por la final del Torneo Clausura 2026 - La Nación",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdHAtcXBZVkRLdXIxQm5tMGp1b2o0Smt0cVpBOUtrMmVXMjlKcUEzU2xZT2xPXzNlU0ExX0JCZElVMG1WT0U5bTYtODhBRUVpME5lb3U4R25UdnlmSGdhY2JoeHA4aXYxRmEweFgzUXB6ekx4N1NWTUc2OVZ6aTZyTmkzdXRiSTktNnA4d0tFQlVuM0pXeFViLVMyZTVyblZPYUNSQ0tXMkI0UWQ5V3EtUmdZSzIzNVVOakdabjhPNnpFUUl1N0lEaHFMNkpsSFdUR2dJNlE1V0I?oc=5",
-      "categoria": "River",
-      "fecha": "Tue, 08 Dec 2026 18:06:00 GMT"
-    },
-    {
       "titulo": "Dónde ver EN VIVO Rosario Central vs. Boca Juniors por el Torneo Clausura 2026 de Argentina: TV y streaming - Bolavip México",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaVdBNXpDWUkxTXBHNzI0NE04VkZDZXNfTHRGYW1YU2dzZXNzV19iSEdZWXdEZTRDWWRMQ25zV2t2OU41eEEzVXlsQjRSR2NrdC1nUnlVenVQR0p2OVlQRnBFUEJfdzlNUmFaVjREV2swWFRPdENTcDh1b050b3QzRFNYOEx2M290WklaOU9jbTRaOVVSNUgzWXZSUm9kd2dfRHpZV0dRN3gwR3lQNW9IeUphd3dvMnlFTmowVEYtVjVjRTlkRlRpSzlPNk9HMWpSSnpEYUx0YndmVHNqdWhtckZjONIB6AFBVV95cUxOelF3UGZnM0xSYWVNZFBCM2VuZDJISGtsUUJGWVpvZWx4RktVUFRWdzk5Vndvcm1qcmNWZXdQR0ZjUE5DVW5hQ1dya0JCSU1pNzhtZXY3MUZCWFEwUDk1OE92bGR4UjJ1TmVITDhfcXAyWWU3NXVLZ1NtX2hUM0MzYlc4ZzRtaHB0WFJyMFg1NW5waENVTFdnTTlqSzhZQXhVRGZER1hWMV9ReVRpMFZfU2QxalJaNldVbHpkdGtJblBsOXRrWEoxMURFdlh6QUJCZDl6dkJBT0c2MTQ3ZjZSVmNCUE1hb2VT?oc=5",
       "categoria": "Boca",
       "fecha": "Sun, 06 Dec 2026 14:35:13 GMT"
+    },
+    {
+      "titulo": "Los 26 jugadores que regresan de sus préstamos a Boca - Cadena 3 Argentina",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZnkwa1ZSVWNyOTFtd1hmajJuLUdreG9lYUU5cjlqY3JwVGl1NmdEWU5fX3ZBbU11MWFrU1FxQlQtbGZYUmZObzV2RjFXZ1FCQ3NNYmJ5eUlkVEFZQm9TVnFxM0N0YkVvdmR4MXN3Mkl3R2toQVNwZ2NmY05uU0duNXI1ajl4RGRWZ29acGktelIwRzVfajdvUWdTWml2aVRy0gGmAUFVX3lxTFBqOGdSTFhnZFd2MXZmLUM0VUJONTBESGlmQzAtTmNRSkV6T0VRWWhJZEtPTi1aRGpRdXhVNG5uX0F3eURaS0EyVWkyRVNXWHVybmpVZXViR3V2WDdrOFlJYmFOM042NHJ6UUJnYjdHTDJlSGhLal9zWUp0TzJ1MkpPaGk3aWZEc2wwUDhIMlFMSmp2Z2VvZmx5eHV0UjFYemxmVk1GX3c?oc=5",
+      "categoria": "Boca",
+      "fecha": "Wed, 09 Dec 2026 22:39:54 GMT"
+    },
+    {
+      "titulo": "Lo quiere Insúa: San Lorenzo busca llevarse a un delantero borrado en Boca este mercado de pases - El Destape",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS281b3NWMWhaclYyYW1mNnVoNXZSdnZxOGtiNEp5b0hDNlVJZUdiN2xtcmRNQi01dXJ4UWV1S1J0MnJXcmh6TXpsQ0ZlRF9wMGVUc0laQ2NUeERyOXo5TzR0aERKcTdBbEthUWN0UEViZkIyeWlJSWNjSEJvNkxuT2xHQXZjQ3ZzN2s5aWlhR1ljTVk2YmRudGhtSjFPMWpwY2YxSFZuT2Y0UEFBdzNoYWY0U3pZRDAwLTJDZjBKbl9fVS03ZFdHdEIzcFBTcDN0NWVmU2NBT0FxeVlW0gHwAUFVX3lxTE1VZW1oWTl2XzNzai1TUm5BRXVHd2UzanJfWXZhMGkwdThPR3FHbVhGaUJ0R2RrSWttU2V5ZVVLYzl6QWx4SFA2Z3BUX1hTd3dKdXduQ2FyQVhIWTFCdHpZc2tXZjg1OFgzb0o1TVVnVGhDZUxvbmZzUjNMelpPRDZBdm9FbWVsUnpsOWxaQTJlQVJickhvMEJpZWtLU3VyTzJoNEktbVV5dkFVM3pBVDd3NVptaWZrMjdqVFZuMWo5N3VPd2xBZVB0bVRYdDB2RXptVV9BVDMzcDVtbnpkQXZXbzFaV1hrMGpDeHdRci1OVA?oc=5",
+      "categoria": "Boca",
+      "fecha": "Wed, 09 Dec 2026 20:42:35 GMT"
+    },
+    {
+      "titulo": "Cuántas chances hay de que Medina vuelva a Boca - TyC Sports",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNDlzcEtCWWFxc3d0NGlGdlFjZmtGU3p2aE9FWmpfWGN3RWhaRHQzZkF6VXVRZlROUjJaTmw0VDRubkNEd1hfbzE5TzZYZk9aN1pTV3lJbkVESjlRdHNveUI2TUpTVG1DblNBNHZuSDA4enByOG05a283UFhUZWJsLXZpWWE4eFc2bVJCUEctaDNvc0lwLUF3OA?oc=5",
+      "categoria": "Boca",
+      "fecha": "Wed, 09 Dec 2026 16:59:00 GMT"
     },
     {
       "titulo": "Una estrella del fútbol mundial reveló que estuvo muy cerca de jugar en Boca: “Tengo hasta una foto con la remera y todo” - Infobae",
@@ -194,16 +212,22 @@
       "fecha": "Wed, 09 Dec 2026 00:39:00 GMT"
     },
     {
-      "titulo": "El fuerte cruce de Leandro Paredes con un periodista de River que lo acusó de no querer jugar la final del Torneo Clausura - TN",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOR1YyajFPZ2FOLVBubDlwX0xGaWI0cmFLNUNVVXphR1RmYWFJcDdwUTN0alR5TmZQV1dHV2hzbHRheUxKZEJ4aUhzMmg4NFFVT29iS004b2RCQnY2NUkwSFI2SFV4RXBLWTNKYU83dFM4Q0poaEs0ZXRWM3A2dXNiVVUxT2hHa2hneFZ2UTVQZm1HM19mU2xXcXdnVnJLTXVpUDJzVHZVRFJCNHE3UGU2NU5zc0lsX2p6MTVEdTRfXzUtc1JaRWowMGhWWUJCRHpfaWhhOTNEZFlzSW9lWGhPVXl3S0lGVVVWbGVzcUQtZmZsTktQV1ZidEtpdm_SAZACQVVfeXFMTnZJYmFWQm1sUUxSSHpqaXQ1YXI2MFdBODVmZFJabW8xTW1yWnFqeTR4c0R4TllEVUtxV010ajRBTmxXRnhDVXFJdERqV3hRMHlzRUtmSmxabkNZUnEzRVRzeE1PbUFwSUJqTmxEX3FBSkNaVmNnLVJpMFFVVlcxa2EzT3ZWdlRhSkpUZzZjb1ppMEQyaXFMb1dTWmRMZ3hDSVdKWVNRcC1JTC1wX0cyOElTYVBUcFFrRnd4NUs3LVlQWkpOTnI2WGFJeEc1ZFdaQ3BKVE1PUC1vcTh6ZmR3UWJ2NGtzbFNjMllzS1VsNHR5MDdsM0ZhRFZxM29yZjdtd2IzRHhIYjUwbEs3M0JLaEI?oc=5",
+      "titulo": "Josué Ayala, el arquero campeón con Boca que a los 38 años sigue jugando al fútbol, pero en los potreros - La Nación",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYUtjeXVhR1BYRjdlMElyVUlHbmxRQWUyeFMwMlpFQzBUWmZ3T2dVemRwWGYzMHBSTXdnTjB2TGV2YUV6UTlNS1JlUFhuQWlReTZTTThmWlBxNlpTZFcxMjhqQ2xtVThfQjJTRjlzN00wZmJ2R3dsWWNGcEF0UDZZRUZGNUZBODczV0oyZ193c29pVUtES1drTThsQXg3WGJhaFdrSHlJeE9GWWZOVEltNHR6dkx2VzU2UWR6NklaOHpUeFl1UFZvbFdDVWp0d2ExcjlhaVpWTWtJU2hqOHFMUTcya1Q1cDh3UFhvS2NMeDZkWFFSdGc?oc=5",
       "categoria": "Boca",
-      "fecha": "Tue, 08 Dec 2026 10:56:44 GMT"
+      "fecha": "Wed, 09 Dec 2026 10:48:00 GMT"
     },
     {
-      "titulo": "Leonel Flores, la joya de Boca, está en el radar del Benfica de Portugal - Cadena 3 Argentina",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZWFuS2Q1UXk0Zi1UYXdfa0hKS255dTFIbG9sTlItVnUyakplX3pYNmZWV01fNVo2UTVaaDd3UklCdVlyWktPME1Ld0VmWEE1VE5FekZTMktfQm4wYWc1d3hqNWVGM2tRSjZGN1R4aEw2Sk5mVjZHbl9kOEhSd0Y2bkxWRDNQeXF2UFVRZEVkWnJkeTdZREdDVlAxcGZ0TW5LcmR2SnZkX3oyQzJxNG4xeGF3cnh3ak3SAcQBQVVfeXFMTW1TT0JERTdHZXdiRDNxZVhEaFRtd05SdFV2WkE2RW4yNXRPM1YtOTl4TzdpbFRBcEVhX082ejJhZS1ZbXZib3ZSU1A2NDFWZ1lCYlZ0ZXRsejE0T0RFWkNpZlZwZWlCMDhCNFZXVXJyVlhKbEw4SlItLUpJdGEwMk0wQTliMW5oRzBCVzlkU0dvTDV1NkFuSU1KbkZUN3FTUWZLMFd5aWphUGdmZDlLVmhiZkFTM1BZS1FGYTZCY3ZNOEE5eg?oc=5",
+      "titulo": "Leandro Paredes habló de sus próximos objetivos en Boca: “Todavía me quedan muchos sueños por cumplir” - TN",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVWtQRThTSW1xOWhGMTFNUGpwUkgtTXlPR0owY2t6WDNrM1pyTTcwV1h3b3NabkszQTA5RUpEQUd1Mm1WLUc2OFZEV0tfdTlxYkNBY3lzeklFWnNzRXZMakUyeG9STVo1Qi1FbGgwXy1yNUJCQU13eGpiMDhOWjhiN2FFUl9aenF2ZFkxSmtxd2RTcFltcGNaNVBFb05UQXZHRTBaUmwxeURteldUTkpNcENXMkhIVmF4OU1JWFJ2am5ydnlBQjB0YnREMkwwcUZ5X0xhcDVFYlUxUVo3MEHSAfIBQVVfeXFMT3RZVFBDVEd6dmhwREZVbUxzd3huRHFKZ3JxWlBSVXlyVlQwVW11QWR4cExQemV5bDB3UjNSUUxuNi1lN1M0Sm5uWjNYZTNMaUJVVTNIampGM19iS180RmtLZXZSV0FzZWNQNENBR1k0UkVmZFFCcHROV3dTckloYkxEeHBrcUR1eWZJeGJHUmgwRzA1T0ZneGlRUW1Pb0EwUnFIMExBYkt3R2ExUXhDZVptTVB6bmlfQ2JSVWlHWkNhRXRla0FoTEVxQU5hM0ZiMnFkYzY0blVPTWFvblpMSFJiR25mVE5fYlM2d3J0X3UwY3c?oc=5",
       "categoria": "Boca",
-      "fecha": "Tue, 08 Dec 2026 19:41:43 GMT"
+      "fecha": "Wed, 09 Dec 2026 16:23:26 GMT"
+    },
+    {
+      "titulo": "Leonel Flores, en la mira del Benfica: cuánto pide Boca por su pase - Planeta Boca Juniors",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR0RObE5Nb0pXdGJVcVhpZll5cUVCZVktdVZwNllZcmZTenJxdnJmeHlhTHVxSHJObUFrejJxSmE5Vm13dUxUNmZQaTJTZ0xrcHZKT2g2V1d1LTdmTlp3ckdSUXVGZDFzTHJ4WnBjU3BxbVRRRy1rMGdqaE90eVREZjhRRW5HWWY1ejlNSFZIQmJjUVVUdVpVZl9oQTNPWlVPaGJBTXNsQlo5R2FKMlBR?oc=5",
+      "categoria": "Boca",
+      "fecha": "Tue, 08 Dec 2026 16:27:57 GMT"
     },
     {
       "titulo": "¿Sigue ligado al club? La alternativa de Boca por si Javier García decide retirarse del fútbol - El Intransigente",
@@ -212,34 +236,10 @@
       "fecha": "Tue, 08 Dec 2026 15:49:43 GMT"
     },
     {
-      "titulo": "Rosario Central eliminó a Boca y enfrentará a River en la final del Clausura - Cba24n",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNelY2QXBFblNXcEI1RkVXdUM1cmVYeGQ3d3BlNEpnVWF6WWlMaXBWbDI4UW0yRGZLdnM2ZlQzOURwanlmV2F4U1Y5V0xPb3Nyc3JtUjdJSk93ZGYtazIyOExVcDFDNjEyeHhZVkZyOGwzaTZ2a1psSElDZWlDYzdGT0FzYzFRX3lZSF81dHF5Wk55bUJ0bUZ0WTVtMTdwVHFJZkc2QW5xY0JWWlJQMF9SZUswY0JpMC1mQmZwUGJrUmpCVGQtOUd1V2NSUExocVozOXhDakZaZHROOFdERFlHcURCOWJieFB4NDdGdGx4dFo?oc=5",
+      "titulo": "Leandro Paredes, envuelto en una pelea callejera: \"Nos faltaron el respeto\" - SPORT",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRG1tbjFLRmwzY3gwanYxY1VVMTBvR0dvbXc5d3czQ0hRS01MLWEzNHhsa05PU0lnS1Z2dVFTR1Qzd2Zwd1Z4X0RiVFM3TjdZRzdkbXF4Y1NMUEJUTkJ2eHZrTXE3YlFIbURHUGxpcjRnbGw0Y2FwWm1BSGNCdjJMa1k4cm5VejFjRWNOU2R3NklfQ1hCNUZsQVgwbTl6R21GY20taEJHb9IBpwFBVV95cUxPSVRMaWFyb0dfVVVfQmJfZU4yMGtKelBzOE5qSXJjM2Z4c2JFaWIxSy1NdHZkQnJrd3kwejBadFFvcjlVU25NNHBzOEdYRVpySmI5YkFuT05mSU8xa25wSXRwemxHZ0tBYmprQV9Kb01BRXRINEdiUXZNa0lEcFNHdFFMVmVNOW1VTmVwbnVfbmZaOXZXR1RRUDlqdW9hUVh6NFJRMDlNSQ?oc=5",
       "categoria": "Boca",
-      "fecha": "Mon, 07 Dec 2026 03:02:00 GMT"
-    },
-    {
-      "titulo": "Boca ya tiene plan para 2027: 3 refuerzos, salidas, pretemporada y el gran sueño de la Copa Libertadores - El Destape",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcUxFTE1YUWpsSGVtMVFfdmlILWl5VVBpWDFQZFhIaWUxdnU0cW5Ga1VxWUFQSnZYb1plcmxmdGtFbHFrcTNlcVRDWk5pUjZPdWw0N1BnNkRES0RxdFFFNzU4ZGNHSjBTRndnMFVoZVYwbFFMUFpRR01NSGs1TkVPUzhjU2g1UXFOQklzQ192SDBGeHc3bThpR3gwdmQzWjVfaWI5eGFJRkdTaWwzMWFCSjhPUlRlOWFPcHY2Wi1LSlFlN1ByNlVBV0V5RVBDeF9KcUpDVHlnTHBlTWw0RlHSAfIBQVVfeXFMTmxGNUM1VWFaaUFYbTVIUVlZZ21CZVdraGl5LXc2THhNUDIxaVBRREZFX3JZZ3VxNHJ4ZHNpbjFEU2M1Y1oyWFhkUFRtN0NUV3Q3R3d1a19DWEI0R0g4U2NoOHQ2anY4RFUyLWcwQm1rVFBJT0FqZkRtc2h1Nk5UanBKekN6N3BzcnRJSDJCcDhlVzV5eVhOSmtzRGZCNGY2bHRtZEwtOG9iMlNyRDhmUGtsUEUxTW1wYmZ5ZTdWQkJGX05tS1h3OHRsMy00bHpScUxEVy0ydTRyRWdXZWE2bTZwaVl1MmJ5NnVOR2pEQWhLUGc?oc=5",
-      "categoria": "Boca",
-      "fecha": "Tue, 08 Dec 2026 16:41:57 GMT"
-    },
-    {
-      "titulo": "Leandro Paredes y Miguel Merentiel, futbolistas del Boca Juniors, protagonizaron una pelea en un restaurante con hinchas del River Plate: ¿qué pasó? - El Tiempo",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPT2Zyc1lDZkhyeC1IaVByYXlTMmszeVYxSHhPUlVxN1JLOHpWX2JBRVA3Nm9tdnY1ajFhcWFVRTJaajQyVGxhaGZ0VWNDZFBpTTJvSnRrYTdvMms4U0lMRWhPS2tILVpWbFAwdGNBNmtJeUlVY2FySVJWUW1wSEllYVFPZ2xLLTVDM2llMFFDbXhMMWs2dGpEblp0QzNmSnBrLWZjV0RsWkJkalIyRzUyVkcyc3M3NnY4VEdScXdQa0ZqRkdJU3ZqMVdiZ2RIQlJLY2xHUmpnZm9qVDkzMWFDeG5JNmk2RGk1ZkFTZzRENm94MUo4WHVzajJTLXZNVllSRXc0aHh2TlRTbUE1R3R0SFc0YkI2akZobDlkUDdaQU9YdWx2UnJRaEVyRExGNmPSAbQCQVVfeXFMTUhmb016STR4alZUR0JhQTQ4NXJVYy00a1NrbGJBQzlQUTBxNFkwcHUzTUxfYWlxZG0zb2w4T0hpbGw5eWlkMm5uMzRSa0V4Y3UzTUg2MVotcTJlbS10VHJKcFJITmxQQUpSbHIyTjYxTi1IOFNRX0pBQ0JFbXZvemZIMGJEangzSEN5ZlVZamlfNEIwbGJDam1hSHVFWVdxV2VZSHVBZ3RNdEdRQUVIZ2p0c0d0ekZrZmRSWU9QNWR6VW03bDRNTVdPamZrSm95eExnWkVNUHdQemNXcXhoZ3lMNFBjRk8yRUdSTnU0eEJLaHV6T2tTOElKbE0wdDBRbGh3d1RTekZoaUx5UHBiampibVktc0pMU0NLUDJCOU1vNnJFN2ZNQko5SXVMdXhSYmN0WUE?oc=5",
-      "categoria": "Boca",
-      "fecha": "Tue, 08 Dec 2026 23:28:29 GMT"
-    },
-    {
-      "titulo": "Los puntajes de Boca vs. Rosario Central por el Torneo Clausura 2026 - Planeta Boca Juniors",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRENTRU1uS19ScF9vR1BFX3JLZjRYWm1FeWJQejNhN1hfekx1TUgxMG1TbHpCMm1iVkJwV0ZLQ0s5MUxqa1Y5VEZENmNRRk11UXp5WnN5OXp3V1BzRzljQ0p6T1ZXWndsZVFZX0NGQnlQaGg0c2ZidzNHT0NPNkdvdnRfMTVTSTQ1dzltbXREU3hIM2hNME5aZEp0cWRUVTNGNGpPLWY5ZGJMbVZteFpoM3M0VQ?oc=5",
-      "categoria": "Boca",
-      "fecha": "Mon, 07 Dec 2026 21:28:04 GMT"
-    },
-    {
-      "titulo": "Boca prepara el mercado de pases 2027: Riquelme y Arruabarrena definieron las prioridades para reforzar el plantel - futbolparatodos.com.ar",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQamotei1FcnB3bnNDeGpCYkgzblBqb2EzcmVZUW11NTByeV9PeDlWQWVINnYycHdRbWJhNXJZTW9KNi1Iek55MUpUc0JRR3JSTHFOc000amJUcXFCMzg1d0RvLUpxMDBYdUxlSVZFZGFhSk1Jb3Y3WnVxeGRkdFc4Yjlkb05fYWgzdllyVjBHUFNDdlZfdFFJQnRzVjRYcVdkYm1QVy1PazNrbWJDVU44MjBDSVBfM2d5UWdmN2hBejRkS09Fb2hfZjVMc0pWMDFhWEkwUC1hT1dMdFdfQzZwQzRWNFNwMTBQdVd2dEZDdkFMZVJtZDdTcjFUSFNzdw?oc=5",
-      "categoria": "Boca",
-      "fecha": "Tue, 08 Dec 2026 20:37:15 GMT"
+      "fecha": "Wed, 09 Dec 2026 17:29:10 GMT"
     },
     {
       "titulo": "“Cuando me retire, lo diré”: Dibu Martínez recordó los padecimientos de la Selección antes de la final del Mundial - TyC Sports",
@@ -248,10 +248,10 @@
       "fecha": "Mon, 07 Dec 2026 15:49:42 GMT"
     },
     {
-      "titulo": "“Cuando me retire, lo diré”: Dibu Martínez habló del problema que condicionó a la Selección argentina antes de la final del Mundial 2026 - TN",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPcHdpWFVQcmtnNGJEZjZnSk9RSVdtMGZtNnZJanZEU09saDFOaFZzWjYwcnpTYW5IX0FkaGFOYTJfZ0tsN01ZaHJCU0Y4SURPejNCaEVuaFMwTkdSWHlYeFlGbnd1b0dMOC1LUDRGT0dvUzFzMjhLcXZZUDdhNng3SlRJZkxuNnZMcmFfQURSVkdnQVVXRDIzbEN5ZU5kQ1NDSS1CemZENDYzWlBiZHhwTzVuWEJZVlN4RUlhSGE2NlZobzZOOElYcFpkV0xvQXRmeHNMdFNWRDVfbWJXX0xuMEJyblVkdG9NTnowRkwtN3BUVHVibzZGZDlZM0LSAZACQVVfeXFMTXVPbFVmN2JhSU9sVU9IRjQwMmNNRHdrbWFVaGdTYnBCcVJFQVBKTWQ5eUhVRnpzTXJsYWc3R2Z2UTdoSkZ3ZF93QksyVWlDSmRsTUdVZEtpSW90dmlvVDJGVzZ0czQyd0swYU9MZkJFZFgwM0RnaUhnU1FkeFZiNV9tOEhrY0ZrSFoyRFZRZlpMa01Ea0pWQm1saVA5VkVkUXNfMUI1SDFBemdRVlBmTTlSamRDNGhMQTVmZFV6a3lEOExDWnBMZEtzS2lZMlYtQmVVejRRa0YzS09tRGhYUkJVX1RocHk0c1F4UTFSdW5Vb3ZDMXJJVDdacV9UWUlJci1XOXVUbmNDTm5vUFVidEk?oc=5",
+      "titulo": "Dibu Martínez reveló el drama físico de la Selección Argentina antes de la final - Cba24n",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc0ZPUHplZ3hYa2taZC1DLXBiNl9wOHZqaVpPZGQ5UFMtOFBwcjR1d1RlVGQ2TlluSDlKMS1kOEZtM014RlRiU3ZRZlljWUwwYmZmTThJS0FuSnBkYWZwazRRLVg2ZUx1OE9zM3JYUEFoa2UtSTNscGNIQ2tNanRhRWJmcU5HOXVuMlJHenRMcTdKUEJtRXEzQmhUU090MjlWNXZzVW1RS0YyM2FWdFJZYlNxUXlQWFpYUF8wWVVNbWZ6VjlnUU5UeEJnN294WVg3YzFYdkFXa2g?oc=5",
       "categoria": "Selección Argentina",
-      "fecha": "Mon, 07 Dec 2026 19:34:15 GMT"
+      "fecha": "Wed, 09 Dec 2026 12:10:58 GMT"
     },
     {
       "titulo": "Dibu Martínez recordó el desgaste de Argentina antes de la final ante España: \"No podíamos levantar las piernas\" - ESPN Argentina",
@@ -260,16 +260,16 @@
       "fecha": "Tue, 08 Dec 2026 03:07:00 GMT"
     },
     {
-      "titulo": "La Selección Argentina Sub-17 sufrió en el final, pero venció a Mozambique y se acomodó en el grupo: reviví lo mejor - TyC Sports",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNU2ZWZ0NsOTBzSFB3eWl6dm1wblRGbDQ1dzY3R0dpc2FpcUtEZUpkM0xkWUVsanROTHhVVXlCVzMxUUQxZXhpU1R5bXdRcGlHTkJLQld1VlBkSzlrMnI3ZHlNb3MtTFREWFJCMHZZb3NvTzdGSEVmNEVRRFhlNHBleHkzX2htbFhWNkRQWDhBbVZnejRndkd3YWFfTzQ4SVNQLW9mSllIUXBkekRVcjg0UUlyM2x6R3RJRE1hQ1UzbTFwX0VZSnYwYWo3Q2dBRnM?oc=5",
+      "titulo": "Paredes, el desgarro doble que lo dejó \"a nada de perderse el Mundial\" y la charla con la que convenció a Scaloni para viajar - TyC Sports",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONXk5enl6bUdSQVNnZV8zbTRQWmhuN2stMVpwOGl3WHd4YVpEMDYzaURjdDF4T18xV3dZQ1NNV0tMZjlVcVNqWnlrUER1LUVKb1BaMUg3aE5EcHBzNlI3cFUyaHhneHBpZFVlZEt2dGNfbUlsd08tMGV6VzZ0alppalNGQUpmWEhpeGtIeDdjMFNXZnpnYzlNY2hzcE1ibDkyOURfOFFHUkFVOThZRjFUNURJV0RLYlFRTFhoaVprdFg5OVBjQ1ZIa0tadmhOWnFzRjl4NmdzQVZPX2Z2TU5IZ3hXQWs?oc=5",
       "categoria": "Selección Argentina",
-      "fecha": "Sun, 22 Nov 2026 08:00:00 GMT"
+      "fecha": "Wed, 09 Dec 2026 18:35:35 GMT"
     },
     {
-      "titulo": "Sin Argentina, así quedaron las semifinales del Mundial Sub 17: cómo sigue y cuándo se juegan ambos partidos - Olé",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSnJHY0MzTUFEb0NtdzFhS2NzaEgwcG9TSDlLTkVxSGgzdWpmRDl4UDhleVVGVjRVdEZaNldEdDBybHJhRjd5Y01EdmprTlA1b041MWg2c3lSWnVTNERjS2M4SjlURnZIVFlTUG1BdHFXdjQyVGkwWjFlMlNIQndzT24wVjdCRlRQamRDLVZRcEV0S0Z4SkQ4LUI0WFNwMTJTQU8xZFFVU1FVY29ia3B2M1luWWhwSURxLTUzaUdTX0tScDc4d2VfVk43aUZlekNLV21sNkpXSDE3bGZxTldXNGRTemVMZ2Z5X2lweVIzczJ4ZjIxeU5ZUm9ZWXZXX2ViTXRZ?oc=5",
+      "titulo": "Leandro Paredes descartó retirarse de la Selección Argentina y apuntó contra FIFA por su suspensión: “Exage... - Bolavip Argentina",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZU13QXZjSE5tTlRhWEZPVlJLRTEtYzJTeVFhbFNWOTdMOVlZWFVqQWxfWHFLT2xscjZPMjhUQWZzdUlhTGNjTzc1cjhkNFBfSjhmdFdQQV9WNHJ1Y0FOY2xGMFJRX1lkdExnVlBvSUR0eVFRVlpaeTRLNmczZTdTb2FHM0pVQml3SWE2S2pZMlJmLUJ0WWlsTHh0QWVBcWVMRnBwTnNXN3JIc1VEMUhJWXpXSE5PTHVVTVVDb0ROb3ZMOUJGYk1KSHZMSHRRWWc0Tk9DaUtMR0FRbVHSAeABQVVfeXFMTXNCazRmN2xkVnRxdFB6OG1CZXdHVndCb2xtckJFdFR2dU5jYjNiZnlGQWVLWVR4ZkNVbmphbmVPMkgyRVJ5anFNazcyVFQxekJ3VjdzT19WZXBlei1VT0FZWTF6dmxmLUp4TlplcnFDQXFvbk9uOEdPdWNLcFJUODRLTVNJYzJGamZ4azh4aUxrYV9RYWg1RGxIX0hKcDBTLVJrQl9RV0FBSWJETTh2Z0pHSk5temVrZmtOTG55TWI0ZUIyd3djRTh1azhRN3VwY1pkNVY1bHhzdDZvODgyRWk?oc=5",
       "categoria": "Selección Argentina",
-      "fecha": "Mon, 07 Dec 2026 20:13:10 GMT"
+      "fecha": "Wed, 09 Dec 2026 20:39:22 GMT"
     },
     {
       "titulo": "La Selección Argentina cayó ante Australia en su debut en el Mundial Sub 17 de Qatar - Olé",
@@ -278,10 +278,16 @@
       "fecha": "Thu, 19 Nov 2026 08:00:00 GMT"
     },
     {
-      "titulo": "Colotto le regaló una camiseta de Colón a Lionel Scaloni en España - El Litoral",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPakctTjlpWXdFVmtEMFhBM0JtNVM4Si1ORUdJbW9qZjIteU1TSGZRMnhpQ1k5MU5wc0dxektlLVd2ZjlQTDFCeUFmaWJaZ01YWU9JMkhhOG41NTI3Z2szUVhseWxScDRhSWZvcGhrNHBJNUpZVUR4dmtyY1pwR3lVV0xPX3NjY0xIRVhTdXBkZ2k1aVRrMjZtbVl6V0VuRzBQaHZtSkNMMl93eUxyenVfekxrSGxueVh6VVBxYmU3OXVFNEdNbHh0ZHp2SE4zMWkyRmNRSEpiWWthdXhrUWhLMHZQb2hJRC1oelRBUA?oc=5",
+      "titulo": "La selección femenina de fútbol de San Marino ganó su primer partido en la historia: quién es la argentina que se convirtió en heroína - Infobae",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVFAzakRCY000MVZCQlVNaTQxbVhfMzJMb2NPSUJaQTZLN1ZMWWM1MGlINFJUeGNBZFJncmlCU2ZSdGV4Mnl0TDdmUEk4VDlpWUI4Qzd3SzFMWHRSUXlKLWZsdnE4dnBPaGlTdGZSTWtxUHVaWU9pQmlocHFRZFlxTXg3MEtiMGJUbl9fRVM0aDE3U2tNTTBlOHdVU3hLQjlDb1QweHMwZkg5Nm9mLXAycTJHVVFqRkxpRGx4aDJVUGNkUUkwckVnOWFIUnVsbWZ0QnRFVUxVa3NwbWdhaEx5WHo4b0FMRk1jeTRfVTlKbDEyeDJlZGk0cU1CZ2hMblBKQUdBWjV2X3RUd9IBpAJBVV95cUxQZlVFc0lKbGo0ZE9WSWIyWkRwZlpDV01md042Nng1RDg2Qnc4aTlLM2stVk43MHlReFY2RU1pWTdHbUw0NC1IU0VWb2J2QXhhUzFNdEY4SEVHMHd5UjczN3BoTkZnVTl0WHhWdDgzZXVaRGFLeHZQM2x5THFjellDbDYydFhsOFFLMGw2X3Zja2ZqRW5iRzBYX3Vaa01ITWxhNUUxUkNueU5keDYwYmJ6YUt5RnNmd29STTBqWjVCcHp0Q1JUX2hsbHdldWE1d3h1QTVVRXo5WWhsdUh3SEJ5azNTSjFXek50RU1IWnhpRHEtVUlmMjBuOXYwSHU2ZlhrYmE5aGFwS08yek5ib1NpZEh1SnJVTnZ0djh0RzNBMFFrTW5D?oc=5",
       "categoria": "Selección Argentina",
-      "fecha": "Tue, 08 Dec 2026 20:41:36 GMT"
+      "fecha": "Wed, 09 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "titulo": "El Sub 17 argentino perdió ante España tras los penales y quedó eliminado del Mundial de la categoría - La Nación",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNb3g4YzhLQTZlUXZyOGtyZngwX1BfZlNqM2Ffdy1yQXpkbnpqQk5IYVJLQ2EyOGo0eFVCdlRwcUVqSHlaTUVTZGZDdnpOZE1FYU1IYmR0enEzTVVkYXZwZ1R4OXhmdEhkME9GQ09NZFBDMXVrbHRYdHlZcjJxV1lZZE5zZVphcjV3THN0NjZhN0FYYkxmOVF4bVNVSkJldjZYZ3FueFRQeUFRMGdnVVBfS2EzMlRXeVpIVWh6SEFPY2Jrdnpxc0stOGFn?oc=5",
+      "categoria": "Selección Argentina",
+      "fecha": "Mon, 07 Dec 2026 18:48:00 GMT"
     },
     {
       "titulo": "Lionel Scaloni confesó su deseo de dirigir al Deportivo La Coruña cuando deje la Selección Argentina: “Serí... - Bolavip Argentina",
@@ -290,16 +296,10 @@
       "fecha": "Tue, 08 Dec 2026 23:14:05 GMT"
     },
     {
-      "titulo": "\"Sería un sueño\": Scaloni reiteró su deseo de dirigir a Deportivo La Coruña - TyC Sports",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNFY5aEU0X0dDTG9uUUp3clJleXpFUWRHSjBtMjk5cjNQaURhakxONHl4Q2REeXVqSGFsWHY3UmhzU0praVZBSUlFc1c5a2QxY0dWQUU4Tm1tVVUxdzZQTHdZLVM5R0JZNS1KSnRUeVZWd0RBY2tTbHpPV0syMU85TzIzWkdQNzlVTUNvdHp5TUtWenhhZm1henduOTF3emgxYXdKbzgtX3Zvb0EyZUZIRjRBN0FtOGFXbGR5Y2Z3ckRxSjZUTFE?oc=5",
+      "titulo": "Lionel Scaloni blanqueó el club al que sueña dirigir a futuro - El Gráfico",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNTlVMnlDLUQyUDhrbkJ6T0tDNWZOS0pvWXlxUGZoSzJES2wzYjd3ZUtqV2h2NE5kMHJXS1ZCWnJRZkdoRzVDRVV2YkpSX0N1azFac2h0Qnc0VXhiU3Ffdm5CNUMtV2c0WVhCUnowRFFTWEdFZzJoMmotVllpcENQV09SOFRvRE5XZTdhLUJ2YmRPcVRqLVFCSnNLN0NfTUtmVl9IZnZURWJBcWNHSmNwWEJmWWluRkdHUjg5aWxINFRsUFNMd0w0?oc=5",
       "categoria": "Selección Argentina",
-      "fecha": "Tue, 08 Dec 2026 20:08:02 GMT"
-    },
-    {
-      "titulo": "Lionel Messi: \"Me costó muchísimo volver a encontrar esa felicidad adentro de la cancha\" - ESPN Argentina",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcXBiSGg2cnB2OWloQWVLd195ZHZYUU0wdXdKSWZSZWNjcXhhUjJoQV9JQkwxVHpTNkVJRTI4NGpPMUZ5MHVSU19ZXzRSYTVRNFctQTNYLVVvWUEzZVlBM01WZVg1Q1p6SmxLeTA2TEtEeHhIWHdvOWZvUWF4X1VxUWZPS3ZxdEtIendBR2tTa0p1ek5NczZsaFBSMmQ4andBSC1rZ2F0SGU3WWdFQmc?oc=5",
-      "categoria": "Selección Argentina",
-      "fecha": "Mon, 07 Dec 2026 23:50:00 GMT"
+      "fecha": "Wed, 09 Dec 2026 15:58:04 GMT"
     }
   ]
 }
